@@ -3,7 +3,7 @@
     "pins": [
       {
         "package": "NWWebSocket",
-        "repositoryURL": "https://github.com/pusher/NWWebSocket.git",
+        "repositoryURL": "https://github.com/lukehillonline/NWWebSocket.git",
         "state": {
           "branch": null,
           "revision": "3d3b8a24b17a0f079195031ca86af117fc158bef",

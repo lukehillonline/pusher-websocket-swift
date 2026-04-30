@@ -9,7 +9,7 @@ let package = Package(
         .library(name: "PusherSwift", targets: ["PusherSwift"])
     ],
     dependencies: [
-        .package(url: "https://github.com/pusher/NWWebSocket.git", .upToNextMajor(from: "0.5.9")),
+        .package(url: "https://github.com/lukehillonline/NWWebSocket.git", .upToNextMajor(from: "0.5.9")),
         .package(url: "https://github.com/pusher/tweetnacl-swiftwrap", .upToNextMajor(from: "1.2.0")),
     ],
     targets: [
